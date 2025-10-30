@@ -4,21 +4,23 @@ Welcome to the laravel12-react-starterkit-base-main wiki!
 
 Follow the steps below to set up the system:
 
-🧩 1. Run Database Migration php artisan migrate
+🧩 1. Run Database Migration 
+            php artisan migrate
 
-🌱 2. Seed the Database php artisan db:seed
+🌱 2. Seed the Database 
+            php artisan db:seed
 
 🌐 3. Generate JSON Language Files
 
 Convert PHP language files into JSON format for frontend use.
 
-php artisan lang:json
+            php artisan lang:json
 
 🔐 4. Sync Permissions from Routes
 
 Automatically sync route-based permissions into the permissions table.
 
-php artisan permissions:sync-from-routes
+            php artisan permissions:sync-from-routes
 
 👤 Default Login Credentials
 
@@ -31,10 +33,10 @@ Password: 12345678
 
 Run the Laravel development server:
 
-php artisan serve
+            php artisan serve
 
 💻 For Frontend (React + Vite)
 
 In a separate terminal, start the frontend development server:
 
-npm install npm run dev
+            npm install npm run dev
