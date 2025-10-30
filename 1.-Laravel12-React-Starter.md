@@ -5,9 +5,11 @@ Welcome to the laravel12-react-starterkit-base-main wiki!
 Follow the steps below to set up the system:
 
 🧩 1. Run Database Migration 
+
             php artisan migrate
 
 🌱 2. Seed the Database 
+
             php artisan db:seed
 
 🌐 3. Generate JSON Language Files
