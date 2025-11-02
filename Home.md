@@ -1,44 +1,69 @@
-Welcome to the laravel12-react-starterkit-base-main wiki!
+🚀 Features
 
-⚙️ Setup Steps
+Our system is designed to streamline development with automatic permissions, multi-language support, and React-integrated validation.
+Below is a summary of what we support:
 
-Follow the steps below to set up the system:
+🔐 1. Role-Based Menu & Authentication
 
-🧩 1. Run Database Migration 
+Full integration with Spatie Laravel Permission
+.
 
-            php artisan migrate
+Each user’s accessible menus and routes are automatically determined by their assigned roles and permissions.
 
-🌱 2. Seed the Database 
+Superuser roles can bypass all restrictions.
 
-            php artisan db:seed
+⚙️ 2. Automatic Permission Enforcement
 
-🌐 3. Generate JSON Language Files
+Routes and actions are automatically protected based on permission settings.
 
-Convert PHP language files into JSON format for frontend use.
+Middleware dynamically checks user access to controllers, routes, and UI components.
 
-            php artisan lang:json
+🧭 3. Permission-Aware UI (React)
 
-🔐 4. Sync Permissions from Routes
+React components can automatically disable or hide buttons and UI actions based on user permissions.
 
-Automatically sync route-based permissions into the permissions table.
+Example: AuthButton will disable itself if the user lacks the required permission.
 
-            php artisan permissions:sync-from-routes
+🪄 4. Auto Permission Sync Command
 
-👤 Default Login Credentials
+One-click permission synchronization from backend routes.
 
-You can now log in using the default superuser account:
+Run the command (via web.php or Artisan) to automatically update your permissions table based on route definitions.
 
-Email: [superuser@demo.com](mailto:superuser@demo.com)
-Password: 12345678
+🌐 5. Multi-Language Support
 
-🚀 5. Start the Application 🖥️ For Backend (Laravel)
+Manage translations in PHP array format, and convert them into JSON using a simple command.
 
-Run the Laravel development server:
+Supports importing/exporting translations to make localization easier across multiple languages.
 
-            php artisan serve
+⚡ 6. Automatic CRUD Generation
 
-💻 For Frontend (React + Vite)
+Consistent structure for Controller, Service, and Repository layers.
 
-In a separate terminal, start the frontend development server:
+Simplifies the creation of new modules by following a standard CRUD pattern.
 
-            npm install npm run dev
+🧩 7. React Form Validation (PHP Rules)
+
+Form validations in React are automatically generated from Laravel’s PHP validation rules.
+
+Ensures frontend and backend validations stay perfectly in sync.
+
+📊 8. Dynamic Report Generator
+
+Create custom reports dynamically from SQL queries.
+
+Supports viewing and exporting reports (PDF/Excel) directly from the web UI.
+
+Ideal for admin dashboards and analytical modules.
+
+🛠️ Tech Stack
+
+Backend: Laravel 12+, PHP 8.1+
+
+Frontend: React + Inertia.js + TypeScript + PrimeReact
+
+Permissions: Spatie Laravel Permission
+
+Database: MySQL / PostgreSQL
+
+Reports: Dynamic report engine with query builder
